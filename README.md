@@ -84,6 +84,7 @@ This repository contains a collection of tutorials, sample code, and guidelines 
 - [JigsawStack Prompt Engine](/tutorials/08-integrations/jigsawstack-prompt-engine): Learn how to automate your workflow and choose the best LLM for your prompts using JigsawStack's Prompt Engine powered by Groq.
 - [JigsawStack Prompt Engine (Replit)](/tutorials/08-integrations/jigsawstack-prompt-engine-replit): Replit-ready JigsawStack example.
 - [LiteLLM Proxy with Groq](/tutorials/08-integrations/litellm-proxy-groq): Learn how to call Groq API through the LiteLLM proxy.
+- [InfinityKeys Local Gateway with Groq](/tutorials/08-integrations/infinitykeys-groq-gateway): Use Groq through a local OpenAI-compatible gateway with a separate client credential and optional fallback routing.
 - [Toolhouse with Groq](/tutorials/08-integrations/toolhouse-for-tool-use-with-groq-api): Learn how to use Toolhouse to create simple tool integrations with Groq.
 
 ### 09. Observability & Evaluation
